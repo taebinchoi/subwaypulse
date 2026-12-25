@@ -1,0 +1,6 @@
+.DS_Store
+Backup/
+build_log.txt
+*.mp4
+__pycache__/
+SubwayPulse.*.toe
